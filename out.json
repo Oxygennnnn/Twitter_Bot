@@ -1,0 +1,617 @@
+﻿{
+  "query": "Drop your project URL\n\nLet鈥檚 drive some traffic since:2025-01-01 lang:en",
+  "query_type": "Top",
+  "fetched_at": "2026-03-05T03:36:15.898140Z",
+  "total_tweets": 15,
+  "statistics": {
+    "total_tweets": 15,
+    "total_engagement": {
+      "likes": 2415,
+      "retweets": 323,
+      "replies": 772,
+      "quotes": 12,
+      "views": 183284
+    },
+    "averages": {
+      "likes_per_tweet": 161.0,
+      "retweets_per_tweet": 21.53,
+      "replies_per_tweet": 51.47
+    },
+    "language_distribution": {
+      "en": 15
+    },
+    "top_hashtags": {
+      "buildinpublic": 1,
+      "BuildingInPublic": 1,
+      "Trending": 1,
+      "work": 1,
+      "freelance": 1,
+      "service": 1,
+      "workwithme": 1,
+      "contact": 1,
+      "explore": 1,
+      "ArtistOnTwitter": 1,
+      "DesignThinking": 1,
+      "GraphicDesign": 1,
+      "photographie": 1,
+      "PoppysFieldProject": 1,
+      "ArtInstallation": 1,
+      "CommunityArt": 1,
+      "WishlistWednesday": 1,
+      "IndieGame": 1,
+      "IndieDev": 1,
+      "Steam": 1
+    },
+    "top_mentions": {
+      "Unfoundnft": 1,
+      "DHCards10": 1
+    },
+    "reply_ratio": 0.0,
+    "top_authors_by_followers": [
+      {
+        "username": "refinedluxury",
+        "name": "REFINED",
+        "followers": 163563,
+        "verified": false,
+        "tweet_count": 1
+      },
+      {
+        "username": "AllInAbe",
+        "name": "ALL IN ABE馃儚",
+        "followers": 149470,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "theejankanator",
+        "name": "Jankanator | Gaming & Giveaways",
+        "followers": 16853,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "mindonchainlabs",
+        "name": "MindOnchainLabs",
+        "followers": 12958,
+        "verified": false,
+        "tweet_count": 1
+      },
+      {
+        "username": "JK_Shazam",
+        "name": "Jungkook Shazam",
+        "followers": 8006,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "DellenJason",
+        "name": "Jason vtart99.tez 馃彺鈥嶁槧锔?馃イ馃惢馃",
+        "followers": 2779,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "DHCards10",
+        "name": "DH Cards",
+        "followers": 1922,
+        "verified": false,
+        "tweet_count": 1
+      },
+      {
+        "username": "ReBef9",
+        "name": "R毛B毛F 鉁岋笍",
+        "followers": 1702,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "chibipuffle",
+        "name": "鈿斤笍Chibipuffle馃惏- 鈽侊笍馃悎鈥嶁瑳",
+        "followers": 647,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "XenommArt",
+        "name": "Xenomm | VGen artist 馃寠鉁?,
+        "followers": 615,
+        "verified": false,
+        "tweet_count": 1
+      }
+    ],
+    "most_active_authors": [
+      {
+        "username": "Nagaraj_Dev143",
+        "name": "Nagaraj",
+        "followers": 366,
+        "verified": false,
+        "tweet_count": 1
+      },
+      {
+        "username": "Tyler__Lewis_",
+        "name": "Tyler Lewis",
+        "followers": 68,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "chibipuffle",
+        "name": "鈿斤笍Chibipuffle馃惏- 鈽侊笍馃悎鈥嶁瑳",
+        "followers": 647,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "DellenJason",
+        "name": "Jason vtart99.tez 馃彺鈥嶁槧锔?馃イ馃惢馃",
+        "followers": 2779,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "_Shaktigupta_",
+        "name": "褧薪伪泻褌喂",
+        "followers": 1,
+        "verified": false,
+        "tweet_count": 1
+      },
+      {
+        "username": "mindonchainlabs",
+        "name": "MindOnchainLabs",
+        "followers": 12958,
+        "verified": false,
+        "tweet_count": 1
+      },
+      {
+        "username": "alfarsmari",
+        "name": "Alfar",
+        "followers": 405,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "imt_network",
+        "name": "Independent Media Token",
+        "followers": 349,
+        "verified": false,
+        "tweet_count": 1
+      },
+      {
+        "username": "AllInAbe",
+        "name": "ALL IN ABE馃儚",
+        "followers": 149470,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "theejankanator",
+        "name": "Jankanator | Gaming & Giveaways",
+        "followers": 16853,
+        "verified": true,
+        "tweet_count": 1
+      }
+    ]
+  },
+  "tweets": [
+    {
+      "id": "2029400455579947045",
+      "url": "https://x.com/Nagaraj_Dev143/status/2029400455579947045",
+      "text": "Day 9 building my SaaS.\n\nWorked on the landing page today.\n\n#buildinpublic https://t.co/SA4wYf30FM",
+      "created_at": "Thu Mar 05 03:35:47 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "Nagaraj_Dev143",
+        "name": "Nagaraj",
+        "followers": 366,
+        "verified": false
+      },
+      "hashtags": [
+        "buildinpublic"
+      ],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029400455579947045"
+    },
+    {
+      "id": "2029398828030243230",
+      "url": "https://x.com/Tyler__Lewis_/status/2029398828030243230",
+      "text": "Started actually working on https://t.co/AsekQ0fQtL today. I built the auth system. This project will be my first time using next JS, ts and Supabase. The set up was a little rough but i think it is getting easier. Today i made the auth system\ntill tm #BuildingInPublic https://t.co/0VnS2KkPnk",
+      "created_at": "Thu Mar 05 03:29:19 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 11,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "Tyler__Lewis_",
+        "name": "Tyler Lewis",
+        "followers": 68,
+        "verified": true
+      },
+      "hashtags": [
+        "BuildingInPublic"
+      ],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029398828030243230"
+    },
+    {
+      "id": "2029400421262082214",
+      "url": "https://x.com/chibipuffle/status/2029400421262082214",
+      "text": "Pls engage as much as you can for the following link!馃挭",
+      "created_at": "Thu Mar 05 03:35:39 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "chibipuffle",
+        "name": "鈿斤笍Chibipuffle馃惏- 鈽侊笍馃悎鈥嶁瑳",
+        "followers": 647,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029400421262082214"
+    },
+    {
+      "id": "2028483793859039656",
+      "url": "https://x.com/DellenJason/status/2028483793859039656",
+      "text": "Good morning and Happy Monday!\n\nLet鈥檚 see your beautiful art!\n\nDrop your NFTs, art, photography and projects below 馃憞 \n\nTag some friends if you like.\n\nQt and or comment. https://t.co/8xisUoNiE9",
+      "created_at": "Mon Mar 02 14:53:18 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 5,
+        "replies": 34,
+        "likes": 25,
+        "quotes": 0,
+        "views": 567,
+        "bookmarks": 1
+      },
+      "author": {
+        "username": "DellenJason",
+        "name": "Jason vtart99.tez 馃彺鈥嶁槧锔?馃イ馃惢馃",
+        "followers": 2779,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2028483793859039656"
+    },
+    {
+      "id": "2029398301431452040",
+      "url": "https://x.com/_Shaktigupta_/status/2029398301431452040",
+      "text": "\"Your Blueprint For Efficiency Starts Here\"\n\n#Trending #work #freelance #service #workwithme #contact #explore #ArtistOnTwitter #DesignThinking #GraphicDesign #photographie https://t.co/cjq3WyeRiq",
+      "created_at": "Thu Mar 05 03:27:14 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 8,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "_Shaktigupta_",
+        "name": "褧薪伪泻褌喂",
+        "followers": 1,
+        "verified": false
+      },
+      "hashtags": [
+        "Trending",
+        "work",
+        "freelance",
+        "service",
+        "workwithme",
+        "contact",
+        "explore",
+        "ArtistOnTwitter",
+        "DesignThinking",
+        "GraphicDesign",
+        "photographie"
+      ],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029398301431452040"
+    },
+    {
+      "id": "2027274229691842972",
+      "url": "https://x.com/mindonchainlabs/status/2027274229691842972",
+      "text": "We鈥檙e glad to announce our collaboration with @Unfoundnft \n馃寫 Project Details 馃寫\n鈥?Project Name: unfoundnft\n鈥?Supply: 4000\n鈥?Network: Ethereum\n\nRaffle link :-\nUnder this tweet 馃憞 \n\n馃搶 I鈥檒l also share some spots under this tweet so tag a friend and drop your wallet address. https://t.co/tz5iVSuXaK",
+      "created_at": "Fri Feb 27 06:46:55 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 16,
+        "replies": 26,
+        "likes": 26,
+        "quotes": 0,
+        "views": 361,
+        "bookmarks": 3
+      },
+      "author": {
+        "username": "mindonchainlabs",
+        "name": "MindOnchainLabs",
+        "followers": 12958,
+        "verified": false
+      },
+      "hashtags": [],
+      "mentions": [
+        "Unfoundnft"
+      ],
+      "is_reply": false,
+      "conversation_id": "2027274229691842972"
+    },
+    {
+      "id": "1998447017136193619",
+      "url": "https://x.com/alfarsmari/status/1998447017136193619",
+      "text": "New site鈥檚 live. \nAvailable for new projects.\nhttps://t.co/JsrBzftG8z https://t.co/L4Vvi80qWr",
+      "created_at": "Tue Dec 09 17:37:52 +0000 2025",
+      "lang": "en",
+      "metrics": {
+        "retweets": 3,
+        "replies": 6,
+        "likes": 230,
+        "quotes": 0,
+        "views": 29886,
+        "bookmarks": 206
+      },
+      "author": {
+        "username": "alfarsmari",
+        "name": "Alfar",
+        "followers": 405,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "1998447017136193619"
+    },
+    {
+      "id": "2029396886269092199",
+      "url": "https://x.com/imt_network/status/2029396886269092199",
+      "text": "03/04/2026 Poppy's Field Project https://t.co/spshhintxM #PoppysFieldProject #ArtInstallation #CommunityArt https://t.co/mJ8XsfrHhA",
+      "created_at": "Thu Mar 05 03:21:36 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 1,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "imt_network",
+        "name": "Independent Media Token",
+        "followers": 349,
+        "verified": false
+      },
+      "hashtags": [
+        "PoppysFieldProject",
+        "ArtInstallation",
+        "CommunityArt"
+      ],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029396886269092199"
+    },
+    {
+      "id": "2029039592280662501",
+      "url": "https://x.com/AllInAbe/status/2029039592280662501",
+      "text": "$100 Giveaway: Like &amp; Drop Your Cashapp \n\nJust turned $200 into over $11,000+ in premium. Now let鈥檚 giveaway some money! \n\nBlessing a follower who likes &amp; retweets 鉂わ笍 https://t.co/1AgBya5sce",
+      "created_at": "Wed Mar 04 03:41:51 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 92,
+        "replies": 164,
+        "likes": 294,
+        "quotes": 4,
+        "views": 104308,
+        "bookmarks": 19
+      },
+      "author": {
+        "username": "AllInAbe",
+        "name": "ALL IN ABE馃儚",
+        "followers": 149470,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029039592280662501"
+    },
+    {
+      "id": "2029224597242212516",
+      "url": "https://x.com/theejankanator/status/2029224597242212516",
+      "text": "馃殌 WISHLIST WEDNESDAY 馃殌\n\nSupporting our indie devs.\n\nDevs 鈥?drop your game below:\n馃幃 Title\n馃幀 Gameplay or trailer\n馃敆 Steam wishlist link\n\nGamers 鈥?what are you wishlisting this week?\n\nLet鈥檚 drive momentum 馃憞\n\n#WishlistWednesday #IndieGame #IndieDev #Steam https://t.co/HfUhvPxyPK",
+      "created_at": "Wed Mar 04 15:56:59 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 9,
+        "replies": 33,
+        "likes": 60,
+        "quotes": 0,
+        "views": 1497,
+        "bookmarks": 3
+      },
+      "author": {
+        "username": "theejankanator",
+        "name": "Jankanator | Gaming & Giveaways",
+        "followers": 16853,
+        "verified": true
+      },
+      "hashtags": [
+        "WishlistWednesday",
+        "IndieGame",
+        "IndieDev",
+        "Steam"
+      ],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029224597242212516"
+    },
+    {
+      "id": "2028397234417766486",
+      "url": "https://x.com/ReBef9/status/2028397234417766486",
+      "text": "Some of you don鈥檛 have any content apart from 鈥渄rop your handles let鈥檚 follow you and retweet for others to see鈥?? https://t.co/6aztrjH7jY",
+      "created_at": "Mon Mar 02 09:09:21 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 1,
+        "likes": 2,
+        "quotes": 0,
+        "views": 26,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "ReBef9",
+        "name": "R毛B毛F 鉁岋笍",
+        "followers": 1702,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2028397234417766486"
+    },
+    {
+      "id": "2028493330297094295",
+      "url": "https://x.com/XenommArt/status/2028493330297094295",
+      "text": "Hii loveliesss 馃挋\nDrop your newest art piece belowww, I wanna see what you鈥檝e been working on latelyyy~\nLet鈥檚 hype each other uppp and spread some good vibes togetherrr 馃鉁╘n#smallartists #artmoots https://t.co/LwWXt881xA",
+      "created_at": "Mon Mar 02 15:31:12 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 116,
+        "replies": 392,
+        "likes": 1638,
+        "quotes": 7,
+        "views": 41306,
+        "bookmarks": 106
+      },
+      "author": {
+        "username": "XenommArt",
+        "name": "Xenomm | VGen artist 馃寠鉁?,
+        "followers": 615,
+        "verified": false
+      },
+      "hashtags": [
+        "smallartists",
+        "artmoots"
+      ],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2028493330297094295"
+    },
+    {
+      "id": "2029240957422424476",
+      "url": "https://x.com/refinedluxury/status/2029240957422424476",
+      "text": "The hardest decision today: Black or White? 馃弫 Both represent peak Italian excellence. Some dream about it, others drive it. Which beast are you taking for a weekend in Monaco? 馃弾锔忦煉╘n\nDrop your color below! 馃憞\n\n#Lamborghini #Aventador #SupercarLife https://t.co/nkZeML5EUF",
+      "created_at": "Wed Mar 04 17:02:00 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 1,
+        "quotes": 0,
+        "views": 72,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "refinedluxury",
+        "name": "REFINED",
+        "followers": 163563,
+        "verified": false
+      },
+      "hashtags": [
+        "Lamborghini",
+        "Aventador",
+        "SupercarLife"
+      ],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029240957422424476"
+    },
+    {
+      "id": "2028938408845070450",
+      "url": "https://x.com/JK_Shazam/status/2028938408845070450",
+      "text": "馃摚 Join our JK_Shazam Challenge\n\nJungkook is such a superstar! 馃憫\n\n馃寑Task: Drop your Shazam screenshots of any songs by #Jungkook. Let鈥檚 give some extra love to #Seven today. 馃挍\n馃寑Goal: 110 screenshots (or more 馃槈) \n馃寑Tags (optional): \n\nJUNGKOOK FOR CALVIN KLEIN\n#JUNGKOOKxCALVINKLEIN \n\n馃幎 Shazam while you stream 馃幎",
+      "created_at": "Tue Mar 03 20:59:47 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 46,
+        "replies": 97,
+        "likes": 96,
+        "quotes": 1,
+        "views": 3163,
+        "bookmarks": 2
+      },
+      "author": {
+        "username": "JK_Shazam",
+        "name": "Jungkook Shazam",
+        "followers": 8006,
+        "verified": true
+      },
+      "hashtags": [
+        "Jungkook",
+        "Seven",
+        "JUNGKOOKxCALVINKLEIN"
+      ],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2028938408845070450"
+    },
+    {
+      "id": "2028446076152205405",
+      "url": "https://x.com/DHCards10/status/2028446076152205405",
+      "text": "Daily ISO 馃敟\nDrop your PC needs馃憞\nRT for exposure\nFollow @DHCards10 \nLet鈥檚 make some deals! 馃拵\n#TheHobbyFamily #TBBCrew #TBBReposts #DHCards https://t.co/cEKyznLkRK",
+      "created_at": "Mon Mar 02 12:23:25 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 36,
+        "replies": 19,
+        "likes": 43,
+        "quotes": 0,
+        "views": 2078,
+        "bookmarks": 3
+      },
+      "author": {
+        "username": "DHCards10",
+        "name": "DH Cards",
+        "followers": 1922,
+        "verified": false
+      },
+      "hashtags": [
+        "TheHobbyFamily",
+        "TBBCrew",
+        "TBBReposts",
+        "DHCards"
+      ],
+      "mentions": [
+        "DHCards10"
+      ],
+      "is_reply": false,
+      "conversation_id": "2028446076152205405"
+    }
+  ]
+}

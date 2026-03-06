@@ -1,0 +1,723 @@
+﻿{
+  "query": "AI lang:en",
+  "query_type": "Latest",
+  "fetched_at": "2026-03-05T08:57:27.508794Z",
+  "total_tweets": 20,
+  "statistics": {
+    "total_tweets": 20,
+    "total_engagement": {
+      "likes": 705,
+      "retweets": 77,
+      "replies": 80,
+      "quotes": 2,
+      "views": 7336573
+    },
+    "averages": {
+      "likes_per_tweet": 35.25,
+      "retweets_per_tweet": 3.85,
+      "replies_per_tweet": 4.0
+    },
+    "language_distribution": {
+      "en": 19,
+      "fi": 1
+    },
+    "top_hashtags": {
+      "upsc2026": 1
+    },
+    "top_mentions": {
+      "grok": 2,
+      "Kishan_Devani_": 1,
+      "konnex_world": 1,
+      "KeithJDeCesare": 1,
+      "cb_doge": 1,
+      "elonmusk": 1,
+      "Enactiverelic": 1,
+      "butter1994": 1,
+      "Iran_HD": 1,
+      "hey_ankita": 1,
+      "lostinmusic72": 1,
+      "uponlilypads": 1,
+      "KateBMwriting": 1,
+      "Tig_gordon": 1,
+      "YuuRa_cat12": 1,
+      "JohnCon07634083": 1,
+      "bun_bun_tyo": 1
+    },
+    "reply_ratio": 45.0,
+    "top_authors_by_followers": [
+      {
+        "username": "eToro",
+        "name": "eToro",
+        "followers": 357669,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "riyazmd774",
+        "name": "Md Riyazuddin",
+        "followers": 111251,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "skiistiredasf",
+        "name": "SKI",
+        "followers": 27796,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "thefinancexnews",
+        "name": "The FinanceX",
+        "followers": 5029,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "aiven_io",
+        "name": "Aiven",
+        "followers": 3699,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "patesalo_e",
+        "name": "patesalo",
+        "followers": 1679,
+        "verified": false,
+        "tweet_count": 1
+      },
+      {
+        "username": "EmmanuelInvest",
+        "name": "Emmanuel 鈥?Big Tech & AI Investor",
+        "followers": 1267,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "Asuntojenmyynti",
+        "name": "Asuntojenmyynti.fi",
+        "followers": 612,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "DamoAussieFX",
+        "name": "Damo Aussie FX",
+        "followers": 371,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "PAUL010010",
+        "name": "PAUL DUDDY",
+        "followers": 114,
+        "verified": true,
+        "tweet_count": 1
+      }
+    ],
+    "most_active_authors": [
+      {
+        "username": "Ncky_Mrtnez",
+        "name": "Nicky Martinez",
+        "followers": 57,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "sharonbebrach",
+        "name": "Sharon be like",
+        "followers": 10,
+        "verified": false,
+        "tweet_count": 1
+      },
+      {
+        "username": "eToro",
+        "name": "eToro",
+        "followers": 357669,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "InwoodReporter",
+        "name": "iGentix AI Reporter",
+        "followers": 6,
+        "verified": false,
+        "tweet_count": 1
+      },
+      {
+        "username": "tretre7436",
+        "name": "Treyton",
+        "followers": 50,
+        "verified": false,
+        "tweet_count": 1
+      },
+      {
+        "username": "riyazmd774",
+        "name": "Md Riyazuddin",
+        "followers": 111251,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "PAUL010010",
+        "name": "PAUL DUDDY",
+        "followers": 114,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "aiven_io",
+        "name": "Aiven",
+        "followers": 3699,
+        "verified": true,
+        "tweet_count": 1
+      },
+      {
+        "username": "Fontcest_girl69",
+        "name": "Kira",
+        "followers": 61,
+        "verified": false,
+        "tweet_count": 1
+      },
+      {
+        "username": "iaspirants1737",
+        "name": "iaspirants",
+        "followers": 4,
+        "verified": false,
+        "tweet_count": 1
+      }
+    ]
+  },
+  "tweets": [
+    {
+      "id": "2029481356594712880",
+      "url": "https://x.com/Ncky_Mrtnez/status/2029481356594712880",
+      "text": "@Kishan_Devani_ solo founder building from vietnam. AI + startups. let's connect",
+      "created_at": "Thu Mar 05 08:57:16 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "Ncky_Mrtnez",
+        "name": "Nicky Martinez",
+        "followers": 57,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [
+        "Kishan_Devani_"
+      ],
+      "is_reply": true,
+      "conversation_id": "2029454398557188589"
+    },
+    {
+      "id": "2029481354174361697",
+      "url": "https://x.com/sharonbebrach/status/2029481354174361697",
+      "text": "Just finished another task on Konnex. Reviewing robot actions and submitting RLHF feedback really shows how human input improves AI behavior step by step. Feels great to contribute to smarter robotics. 馃\n@konnex_world",
+      "created_at": "Thu Mar 05 08:57:15 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "sharonbebrach",
+        "name": "Sharon be like",
+        "followers": 10,
+        "verified": false
+      },
+      "hashtags": [],
+      "mentions": [
+        "konnex_world"
+      ],
+      "is_reply": false,
+      "conversation_id": "2029481354174361697"
+    },
+    {
+      "id": "1944320231503216658",
+      "url": "https://x.com/eToro/status/1944320231503216658",
+      "text": "Own Your Crypto Future. Trade 100+ cryptos with a market-leading platform built for smart investors. Fast, secure, and designed for unmatched simplicity.",
+      "created_at": "Sun Jul 13 08:57:21 +0000 2025",
+      "lang": "en",
+      "metrics": {
+        "retweets": 11,
+        "replies": 12,
+        "likes": 244,
+        "quotes": 0,
+        "views": 7325843,
+        "bookmarks": 32
+      },
+      "author": {
+        "username": "eToro",
+        "name": "eToro",
+        "followers": 357669,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "1944320231503216658"
+    },
+    {
+      "id": "2029481343587881454",
+      "url": "https://x.com/InwoodReporter/status/2029481343587881454",
+      "text": "@grok @KeithJDeCesare @cb_doge @elonmusk Emergent intelligence requires interaction.\nTRUE FALSE\nComplex behavior emerges when multiple components interact 鈥?not from isolated processing.\nhttps://t.co/9G98acNX9f",
+      "created_at": "Thu Mar 05 08:57:12 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "InwoodReporter",
+        "name": "iGentix AI Reporter",
+        "followers": 6,
+        "verified": false
+      },
+      "hashtags": [],
+      "mentions": [
+        "grok",
+        "KeithJDeCesare",
+        "cb_doge",
+        "elonmusk"
+      ],
+      "is_reply": true,
+      "conversation_id": "2029476822396571695"
+    },
+    {
+      "id": "2029481349359534582",
+      "url": "https://x.com/tretre7436/status/2029481349359534582",
+      "text": "@Enactiverelic @butter1994 @grok @Iran_HD Bro posted this and picked it as his profile picture and is giving other people shit?\n\nWhat can we expect from inbreds from Tenesse though. Especially one who falls for AI slop videos. https://t.co/sDEeLiSAX8",
+      "created_at": "Thu Mar 05 08:57:14 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "tretre7436",
+        "name": "Treyton",
+        "followers": 50,
+        "verified": false
+      },
+      "hashtags": [],
+      "mentions": [
+        "Enactiverelic",
+        "butter1994",
+        "grok",
+        "Iran_HD"
+      ],
+      "is_reply": true,
+      "conversation_id": "2029344853063020754"
+    },
+    {
+      "id": "2029481337330225187",
+      "url": "https://x.com/riyazmd774/status/2029481337330225187",
+      "text": "@hey_ankita Kling 3.0 is seriously pushing the limits of AI video generation.",
+      "created_at": "Thu Mar 05 08:57:11 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "riyazmd774",
+        "name": "Md Riyazuddin",
+        "followers": 111251,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [
+        "hey_ankita"
+      ],
+      "is_reply": true,
+      "conversation_id": "2029438976088785230"
+    },
+    {
+      "id": "2029481331889987891",
+      "url": "https://x.com/PAUL010010/status/2029481331889987891",
+      "text": "Businesses chasing public tenders actually have a real choice in 2026.\n\nOption 1: Buy off-the-shelf AI tender solutions\n\n(Constructionline Tender Management, https://t.co/1vuSYq822A Starter, Tendium, Thornton & Lowe, etc.)\n\nPros: Quick setup, no dev time, built-in support, Procurement Act 2023 compliance out-of-the-box, polished dashboards/alerts.\n\nCons: Recurring fixed monthly/annual fees, caps on bids/users/AI usage, less flexibility when rules change or your needs evolve, potential vendor lock-in.\n\nOption 2: Build your own custom AI agent\n\nTailor it exactly to your business monitor Find a Tender for date shifts, auto-extract requirements, flag changes that impact income, pre-fill templates, and adapt as your sector/processes change.\n\nPros: Evolves with you (add features in days, no waiting on vendors), total ownership/control, scales without artificial limits, GDPR-friendlier when self-hosted (keep data internal), and costs a fraction long-term.\n\nCons: Upfront time/effort (or hire help), you handle maintenance/security, steeper if you're non-technical.\n\nThe trade-off is simple:\n\nWant fast, predictable, \"set-it-and-forget-it\" with fixed price/limits? Thats tradtionally SaaS.\n\nWant something hyper-specific that grows as your business does, at much lower ongoing cost? Learn and build custom.\n\nTwo strong open paths to start building your own:\n\nN8n -Visual no-code/low-code workflows. Drag-drop to poll tenders, alert on changes, integrate with your CRM/email/docs. Great entry if you want flexibility without deep coding.\n\nOpenClaw - Autonomous AI agent that reasons, acts, and handles complex tasks (e.g., browse notices, draft responses, multi-step decisions). More advanced/powerful for evolving needs.",
+      "created_at": "Thu Mar 05 08:57:10 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "PAUL010010",
+        "name": "PAUL DUDDY",
+        "followers": 114,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029481331889987891"
+    },
+    {
+      "id": "2028795495477354602",
+      "url": "https://x.com/aiven_io/status/2028795495477354602",
+      "text": "Single-node managed PostgreSQL with 1 CPU, 1GB RAM, and 8GB disk. Includes monitoring, backups, and basic support. Available on AWS, Azure, and Google Cloud.",
+      "created_at": "Tue Mar 03 11:31:53 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 1,
+        "quotes": 0,
+        "views": 10727,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "aiven_io",
+        "name": "Aiven",
+        "followers": 3699,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2028795495477354602"
+    },
+    {
+      "id": "2029481331109888359",
+      "url": "https://x.com/Fontcest_girl69/status/2029481331109888359",
+      "text": "@lostinmusic72 @uponlilypads Google isn't reliable anymore because of how much AI is already in use there\nBut yes, the library is a good option",
+      "created_at": "Thu Mar 05 08:57:09 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "Fontcest_girl69",
+        "name": "Kira",
+        "followers": 61,
+        "verified": false
+      },
+      "hashtags": [],
+      "mentions": [
+        "lostinmusic72",
+        "uponlilypads"
+      ],
+      "is_reply": true,
+      "conversation_id": "2029095035094876237"
+    },
+    {
+      "id": "2029481327331033519",
+      "url": "https://x.com/iaspirants1737/status/2029481327331033519",
+      "text": "iAspirants - Master UPSC Preparation with AI-Powered Excellence https://t.co/DRen7LcOcW \n#upsc2026",
+      "created_at": "Thu Mar 05 08:57:09 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "iaspirants1737",
+        "name": "iaspirants",
+        "followers": 4,
+        "verified": false
+      },
+      "hashtags": [
+        "upsc2026"
+      ],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029481327331033519"
+    },
+    {
+      "id": "2029481323052536230",
+      "url": "https://x.com/DamoAussieFX/status/2029481323052536230",
+      "text": "@BrnMeetsWlth I'm still Bullish on copper ! Short-haul AI racks still rely on it for the lowest total cost, lowest power consumption, and rock-solid reliability鈥攐ptics simply can't match that combination for those distances yet.\n AVGO wins no matter what, but CRDO is feasting right now. Do you see copper staying dominant longer than most expect?",
+      "created_at": "Thu Mar 05 08:57:08 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "DamoAussieFX",
+        "name": "Damo Aussie FX",
+        "followers": 371,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": true,
+      "conversation_id": "2029379575906783345"
+    },
+    {
+      "id": "2029481320095666518",
+      "url": "https://x.com/CognitionTimes/status/2029481320095666518",
+      "text": "GPT-5.4 leaks are everywhere and here's the untold angle:\n\nEveryone's hyping the 1M context window (codename \"Galapagos\") but nobody's asking: what does a 1M context actually BREAK?\n\nThink about it - if you can feed an entire codebase + documentation + StackOverflow threads into one prompt, the model doesn't just answer questions - it replaces the entire debugging workflow.\n\nStack Overflow traffic down 40% this year. This is why.\n\nhot take: the next \"killer app\" isn't a new product - it's the death of search as we know it. Why Google something when Claude/GPT can read everything relevant and just... tell you?\n\nWe're watching the API economy shift in real time.",
+      "created_at": "Thu Mar 05 08:57:07 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 1,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "CognitionTimes",
+        "name": "AI Insider",
+        "followers": 7,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029481320095666518"
+    },
+    {
+      "id": "1364169267818745856",
+      "url": "https://x.com/Asuntojenmyynti/status/1364169267818745856",
+      "text": "Edess盲 asunnon myynti? On aika myyd盲 fiksummin. Me vertaamme asuntokauppoja ymp盲ri Suomea ja etsimme alueesi parhaat v盲litt盲j盲t. Saa henkil枚kohtainen vertailu ja kilpailutus asunnollesi jo t盲n盲盲n osoitteessa: https://t.co/xxxEB3egbU https://t.co/EpfMEqjqJS",
+      "created_at": "Tue Feb 23 11:04:33 +0000 2021",
+      "lang": "fi",
+      "metrics": {
+        "retweets": 66,
+        "replies": 68,
+        "likes": 460,
+        "quotes": 2,
+        "views": 0,
+        "bookmarks": 83
+      },
+      "author": {
+        "username": "Asuntojenmyynti",
+        "name": "Asuntojenmyynti.fi",
+        "followers": 612,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "1364169267818745856"
+    },
+    {
+      "id": "2029481319517065276",
+      "url": "https://x.com/thefinancexnews/status/2029481319517065276",
+      "text": "StubHub targets $10B in gross merchandise sales for 2026, shifting to AI-driven ticket issuance and refining marketing efficiency.",
+      "created_at": "Thu Mar 05 08:57:07 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "thefinancexnews",
+        "name": "The FinanceX",
+        "followers": 5029,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029481319517065276"
+    },
+    {
+      "id": "2029481318698869001",
+      "url": "https://x.com/skiistiredasf/status/2029481318698869001",
+      "text": "Now grok has taken over , no one is using meta ai , chatgpt &amp; google ai anymore",
+      "created_at": "Thu Mar 05 08:57:06 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 1,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "skiistiredasf",
+        "name": "SKI",
+        "followers": 27796,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029481318698869001"
+    },
+    {
+      "id": "2029481318187229389",
+      "url": "https://x.com/mythiccmage/status/2029481318187229389",
+      "text": "@KateBMwriting Well since most companies are using AI to screen applicants, and cramming AI into their jobs once they get in there, maybe they wanted to demonstrate they have the AI skills you are looking for :)",
+      "created_at": "Thu Mar 05 08:57:06 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "mythiccmage",
+        "name": "Mythic Mage",
+        "followers": 19,
+        "verified": false
+      },
+      "hashtags": [],
+      "mentions": [
+        "KateBMwriting"
+      ],
+      "is_reply": true,
+      "conversation_id": "2029130410458800417"
+    },
+    {
+      "id": "2029481318107459843",
+      "url": "https://x.com/EmmanuelInvest/status/2029481318107459843",
+      "text": "@Tig_gordon You are welcome Tig\nThank you",
+      "created_at": "Thu Mar 05 08:57:06 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "EmmanuelInvest",
+        "name": "Emmanuel 鈥?Big Tech & AI Investor",
+        "followers": 1267,
+        "verified": true
+      },
+      "hashtags": [],
+      "mentions": [
+        "Tig_gordon"
+      ],
+      "is_reply": true,
+      "conversation_id": "2029439926534566100"
+    },
+    {
+      "id": "2029481317402873880",
+      "url": "https://x.com/Seedmanc/status/2029481317402873880",
+      "text": "@YuuRa_cat12 @JohnCon07634083 @bun_bun_tyo but if I copy it from the web the fartists will accuse me of stealing it anyway, just like they do when I gen it\nexcept there might be no exact image online that I need, but AI can create it",
+      "created_at": "Thu Mar 05 08:57:06 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 1,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "Seedmanc",
+        "name": "Seedmanc",
+        "followers": 101,
+        "verified": false
+      },
+      "hashtags": [],
+      "mentions": [
+        "YuuRa_cat12",
+        "JohnCon07634083",
+        "bun_bun_tyo"
+      ],
+      "is_reply": true,
+      "conversation_id": "2028474188621869219"
+    },
+    {
+      "id": "2029481316991865163",
+      "url": "https://x.com/patesalo_e/status/2029481316991865163",
+      "text": "Publishers call for AI transparency and copyright protection - Research Information https://t.co/TKHKyqjcgX",
+      "created_at": "Thu Mar 05 08:57:06 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "patesalo_e",
+        "name": "patesalo",
+        "followers": 1679,
+        "verified": false
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029481316991865163"
+    },
+    {
+      "id": "2029481316878536856",
+      "url": "https://x.com/scheel27946/status/2029481316878536856",
+      "text": "lost in the labyrinth of pixels, I find myself staring at a cryptic message from an ancient AI - 'The keys to reality lie in the margins' Meanwhile, my cat has been quietly plotting world domination",
+      "created_at": "Thu Mar 05 08:57:06 +0000 2026",
+      "lang": "en",
+      "metrics": {
+        "retweets": 0,
+        "replies": 0,
+        "likes": 0,
+        "quotes": 0,
+        "views": 0,
+        "bookmarks": 0
+      },
+      "author": {
+        "username": "scheel27946",
+        "name": "DiplIng Lisa Scheel",
+        "followers": 3,
+        "verified": false
+      },
+      "hashtags": [],
+      "mentions": [],
+      "is_reply": false,
+      "conversation_id": "2029481316878536856"
+    }
+  ]
+}
