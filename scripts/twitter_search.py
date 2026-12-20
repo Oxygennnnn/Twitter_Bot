@@ -152,7 +152,8 @@ def get_api_key(api_key_arg: Optional[str]) -> str:
     return api_key
 
 
-def fetch_tweets(api_key: str, query: str, query_type: str = "Top", cursor: str = "") -> Dict[str, Any]:
+def fetch_tweets(api_key: str, query: str, query_type: str = "Top", cursor: str = "",
+                 *, blipbird: bool = False) -> Dict[str, Any]:
     """
     Fetch a single page of tweets from the Twitter API.
 
@@ -168,6 +169,7 @@ def fetch_tweets(api_key: str, query: str, query_type: str = "Top", cursor: str 
     Raises:
         TwitterSearchError: If the API request fails
     """
+    endpoint = "https://api.blipbird.com/twitter/tweet/advanced_search" if blipbird else API_BASE_URL
     headers = {
         "X-API-Key": api_key,
         "Content-Type": "application/json"
@@ -180,7 +182,9 @@ def fetch_tweets(api_key: str, query: str, query_type: str = "Top", cursor: str 
     }
 
     try:
-        response = requests.get(API_BASE_URL, headers=headers, params=params, timeout=30)
+        response = requests.get(endpoint, headers=headers, params=params, timeout=30, allow_redirects=False)
+        if 300 <= response.status_code < 400:
+            raise TwitterSearchError("Search redirect refused")
         response.raise_for_status()
         return response.json()
     except requests.exceptions.RequestException as e:
@@ -188,7 +192,7 @@ def fetch_tweets(api_key: str, query: str, query_type: str = "Top", cursor: str 
 
 
 def fetch_all_tweets(api_key: str, query: str, max_results: int = DEFAULT_MAX_RESULTS,
-                     query_type: str = "Top") -> List[Dict[str, Any]]:
+                     query_type: str = "Top", *, blipbird: bool = False) -> List[Dict[str, Any]]:
     """
     Fetch all tweets up to max_results using pagination.
 
@@ -206,12 +210,13 @@ def fetch_all_tweets(api_key: str, query: str, max_results: int = DEFAULT_MAX_RE
     """
     all_tweets = []
     cursor = ""
+    seen_cursors = set()
     page_count = 0
     max_pages = (max_results + RESULTS_PER_PAGE - 1) // RESULTS_PER_PAGE
 
     while len(all_tweets) < max_results:
         try:
-            data = fetch_tweets(api_key, query, query_type, cursor)
+            data = fetch_tweets(api_key, query, query_type, cursor, blipbird=blipbird)
             page_count += 1
 
             # Extract tweets from response
@@ -232,6 +237,9 @@ def fetch_all_tweets(api_key: str, query: str, max_results: int = DEFAULT_MAX_RE
                 break
 
             cursor = data.get("next_cursor", "")
+            if not cursor or cursor in seen_cursors:
+                break
+            seen_cursors.add(cursor)
 
             # Safety check to prevent infinite loops
             if page_count >= max_pages + 5:
@@ -239,6 +247,8 @@ def fetch_all_tweets(api_key: str, query: str, max_results: int = DEFAULT_MAX_RE
                 break
 
         except TwitterSearchError as e:
+            if not all_tweets:
+                raise
             print(f"Warning: Failed to fetch page {page_count + 1}: {str(e)}", file=sys.stderr)
             break
 
@@ -380,6 +390,7 @@ def main():
     parser = argparse.ArgumentParser(
         description="Search Twitter using advanced search and analyze results"
     )
+    parser.add_argument("--provider", choices=["twitterapi", "blipbird"], default="twitterapi")
     parser.add_argument("api_key", nargs="?", help="Twitter API key (or set TWITTER_API_KEY env var)")
     parser.add_argument("query", help="Search query (e.g., 'AI' OR 'ChatGPT' from:elonmusk)")
     parser.add_argument("--max-results", type=int, default=DEFAULT_MAX_RESULTS,
@@ -399,7 +410,15 @@ def main():
 
     try:
         # Get API key
-        api_key = get_api_key(args.api_key)
+        blipbird = args.provider == "blipbird"
+        if blipbird:
+            if args.api_key:
+                raise TwitterSearchError("Use BLIPBIRD_API_KEY without a positional key")
+            api_key = os.getenv("BLIPBIRD_API_KEY", "").strip()
+            if not api_key:
+                raise TwitterSearchError("BLIPBIRD_API_KEY is required")
+        else:
+            api_key = get_api_key(args.api_key)
 
         # Fetch tweets
         print(f"Searching for: {args.query}", file=sys.stderr)
@@ -407,7 +426,7 @@ def main():
         print(f"Max results: {args.max_results}", file=sys.stderr)
         print(file=sys.stderr)
 
-        raw_tweets = fetch_all_tweets(api_key, args.query, args.max_results, args.query_type)
+        raw_tweets = fetch_all_tweets(api_key, args.query, args.max_results, args.query_type, blipbird=blipbird)
 
         if not raw_tweets:
             print("No tweets found.", file=sys.stderr)

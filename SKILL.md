@@ -11,9 +11,15 @@ Search Twitter for keywords using advanced search syntax, fetch up to 1000 relev
 
 ## Prerequisites
 
-**API Key Required**: Users must configure their Twitter API key from https://twitterapi.io
+[TwitterAPI.io](https://twitterapi.io/) closed on 2026-12-19. To use Blipbird, set `BLIPBIRD_API_KEY` and invoke the Python CLI directly:
 
-The API key can be provided in three ways:
+```bash
+python3 scripts/twitter_search.py "AI lang:en" --provider blipbird --max-results 10
+```
+
+The API bills returned posts before the local result limit. A first-page error exits nonzero. A later error warns and retains partial results. Remove the provider flag and unset the new key to revert. The shell wrapper still supplies a positional legacy key and is only for the legacy path.
+
+Legacy credentials can be supplied in three ways:
 1. **Environment variable** (recommended): Set `TWITTER_API_KEY` in your `~/.bashrc` or `~/.zshrc`
    ```bash
    echo 'export TWITTER_API_KEY="your_key_here"' >> ~/.bashrc
@@ -24,7 +30,7 @@ The API key can be provided in three ways:
 
 ## Quick Start
 
-### Using the Wrapper Script (Recommended)
+### Using the Wrapper Script (Legacy)
 
 The wrapper script automatically handles environment variable loading and dependency checks:
 
